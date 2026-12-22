@@ -1,0 +1,29 @@
+{
+  "mockDb": [
+    {
+      "_id": "1",
+      "title": "programming 101",
+      "description": "- Professional yet engaging, suitable for a student tech club.\r\n- Use animation for text transitions or subtle motion effects (e.g., glowing highlights, sliding elements).\r\n- Balanced layout: event title at the center, QR code at the bottom, contact/social info in footer.\r\n- Colors: Tech-inspired palette (blue, green, or dark background with bright accents).\r\n",
+      "status": "In-Progress",
+      "versions": [
+        {
+          "fileUrl": "/uploads/76001965639c1a9554d822d3c3ad8296",
+          "notes": "",
+          "uploadedAt": "2026-03-19T19:31:33.953Z"
+        },
+        {
+          "fileUrl": "/uploads/ff07250ee003ecbaadecf2238b2cfc6e",
+          "notes": "wht needs changes\r\n",
+          "uploadedAt": "2026-03-19T19:31:52.289Z"
+        },
+        {
+          "fileUrl": "/placeholder-image.jpg",
+          "notes": "",
+          "uploadedAt": "2026-03-22T17:59:07.946Z"
+        }
+      ],
+      "createdAt": "2026-03-19T19:31:09.996Z"
+    }
+  ],
+  "nextId": 2
+}
